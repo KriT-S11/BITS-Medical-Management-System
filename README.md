@@ -1,6 +1,6 @@
 Commands -
-Verify if there is .env file
-Verufy if the MongoDb is running
+Verify if there is .env file + 
+Verify if the MongoDb is running
 
 Commands -
 docker compose up -d
